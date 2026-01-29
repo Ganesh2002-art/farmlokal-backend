@@ -1,0 +1,27 @@
+{
+  "name": "farmlokal-backend",
+  "version": "1.0.0",
+  "description": "FarmLokal backend assignment",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": ["node", "typescript", "mysql", "redis", "backend"],
+  "author": "your-name",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "ioredis": "^5.3.2",
+    "mysql2": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
